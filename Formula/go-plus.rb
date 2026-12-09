@@ -1,7 +1,7 @@
 class GoPlus < Formula
   desc "Trendvidia \"plus\" fork of Go with extended -buildmode=plugin support"
   homepage "https://github.com/trendvidia/go"
-  version "1.27.4"
+  version "1.27.5"
   license "BSD-3-Clause"
 
   # Prebuilt toolchain archives from the release. macOS is arm64-only
@@ -9,26 +9,26 @@ class GoPlus < Formula
   on_macos do
     depends_on arch: :arm64
     on_arm do
-      url "https://github.com/trendvidia/go/releases/download/v1.27.4/go1.27.4-plus.darwin-arm64.tar.gz"
-      sha256 "9bc2c49f6d82534a625359780b82c77881c0c9d005379e0693b2fb03d357e80b"
+      url "https://github.com/trendvidia/go/releases/download/v1.27.5/go1.27.5-plus.darwin-arm64.tar.gz"
+      sha256 "4e034e66c03bf2b76adf3b5602c1e50116c12a17ec926deca4bf0b3af3b16c13"
     end
     # Never installed: depends_on above refuses an Intel Mac. `brew tap`
     # loads every formula as each OS/arch, though, and a formula with no
     # url on Intel macOS fails that check and aborts the whole tap.
     on_intel do
-      url "https://github.com/trendvidia/go/releases/download/v1.27.4/go1.27.4-plus.darwin-arm64.tar.gz"
-      sha256 "9bc2c49f6d82534a625359780b82c77881c0c9d005379e0693b2fb03d357e80b"
+      url "https://github.com/trendvidia/go/releases/download/v1.27.5/go1.27.5-plus.darwin-arm64.tar.gz"
+      sha256 "4e034e66c03bf2b76adf3b5602c1e50116c12a17ec926deca4bf0b3af3b16c13"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/trendvidia/go/releases/download/v1.27.4/go1.27.4-plus.linux-arm64.tar.gz"
-      sha256 "daf4aecea6cd0b4fc99f1d3d7f810d5c7f2197f8081aaf171022464cd06dc08e"
+      url "https://github.com/trendvidia/go/releases/download/v1.27.5/go1.27.5-plus.linux-arm64.tar.gz"
+      sha256 "9e2c79b22c894ba6b8b3516586ba6156295e0da439c77f2d69267aaa934ba892"
     end
     on_intel do
-      url "https://github.com/trendvidia/go/releases/download/v1.27.4/go1.27.4-plus.linux-amd64.tar.gz"
-      sha256 "b207eef37f062b008d4ffe0c800497d7143906cfa36a6d4b61e9cc966edeb919"
+      url "https://github.com/trendvidia/go/releases/download/v1.27.5/go1.27.5-plus.linux-amd64.tar.gz"
+      sha256 "22a18288a2da37543621845e28f814fcbb98b0467bfc98e03df87be2fda7f664"
     end
   end
 
